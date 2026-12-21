@@ -1,0 +1,81 @@
+:root {
+  /* Brand & Accent */
+  --color-brand-900: #141b2d;
+  --color-brand-800: #1c253d;
+  --color-brand-700: #273454;
+  --color-brand-600: #354772;
+  --color-brand-500: #486096;
+  --color-accent: #c88a2e;
+  --color-accent-hover: #ad7521;
+  --color-accent-soft: #fbf3e4;
+  --color-accent-border: #edd3a4;
+
+  /* Neutrals */
+  --color-bg: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f2f5;
+  --color-border: #e1e5ec;
+  --color-border-strong: #cbd2de;
+  --color-text: #1b2232;
+  --color-text-secondary: #515d73;
+  --color-text-muted: #707d94;
+  --color-text-inverse: #f8fafc;
+
+  /* Semantic */
+  --color-success: #157347;
+  --color-success-soft: #e8f5ee;
+  --color-success-border: #b7e1c9;
+  --color-warning: #9a6700;
+  --color-warning-soft: #fff8e1;
+  --color-warning-border: #f3d78e;
+  --color-danger: #b42318;
+  --color-danger-soft: #fef2f2;
+  --color-danger-border: #f8c4c0;
+  --color-info: #1d4ed8;
+  --color-info-soft: #eff6ff;
+  --color-info-border: #bfd6fb;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.14);
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --topbar-height: 64px;
+  --container-max: 1200px;
+
+  /* Transitions */
+  --transition-fast: 140ms ease;
+}
+

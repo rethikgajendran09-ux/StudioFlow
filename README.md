@@ -211,13 +211,6 @@ npm run build:client
 
 ---
 
-## Demo
-
-- **Live Demo:** _[Add deployed URL here]_
-- **Demo Video / Walkthrough:** _[Add Loom/YouTube link here]_
-
----
-
 ## AI Tool Usage & Transparency
 
 - **Google Antigravity** was the primary AI coding assistant used to develop and debug the application, including architecture planning, scaffolding the Express and React codebases, implementing validation and automated tests, investigating and fixing a live MongoDB Atlas replica-set transaction issue, and cleaning up the repository and documentation.

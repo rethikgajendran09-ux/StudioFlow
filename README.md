@@ -209,5 +209,26 @@ npm run build:client
 
 ## AI Tool Usage & Transparency
 
-Google Antigravity was used as the primary AI coding assistant throughout development, including architecture planning, scaffolding the Express and React codebases, implementing validation and automated tests, investigating and fixing a live MongoDB Atlas replica-set transaction issue, and cleaning up the repository and documentation. All business rules, schema requirements, and credentials were defined by me, and changes were reviewed through automated tests, linting, builds, and local verification.
+- **Google Antigravity** was the primary AI coding assistant used to develop and debug the application, including architecture planning, scaffolding the Express and React codebases, implementing validation and automated tests, investigating and fixing a live MongoDB Atlas replica-set transaction issue, and cleaning up the repository and documentation.
+- **CodeZero** was used solely for repository exploration, source-code analysis, and test coverage review. CodeZero did not generate or modify application code and did not execute the test suite.
+- All business rules, schema requirements, and credentials were defined by me, and all code and findings were reviewed through automated tests, linting, builds, and local verification.
+
+---
+
+## CodeZero Usage & Independent Verification
+
+### 1. Architecture and Batch Scheduling Analysis
+- **What CodeZero helped investigate:** Traced the batch creation workflow end-to-end across React, Axios, Express, middleware, controllers, services, and MongoDB, surfacing authentication/authorization checks, Zod validation, `SlotLock` bucket calculations, and transaction handling.
+- **What I independently checked:** Cross-checked the traced authentication, authorization, Zod validation, `SlotLock` 30-minute bucket logic, and transaction flow directly against the actual source files, reviewing the findings and catching/correcting inaccurate initial explanations.
+- **Outcome:** Confirmed the documented architecture and scheduling flow accurately match the implemented codebase and corrected misleading explanation details before submission.
+
+### 2. Attendance Workflow and Privacy Analysis
+- **What CodeZero helped investigate:** Traced the Teacher, Admin, and Student attendance workflows across routes, services, and models, focusing on teacher ownership restrictions, student data privacy, unique compound indexes, idempotent upserts, and monthly class tracking calculations.
+- **What I independently checked:** Independently tested teacher attendance submission and updates, Admin attendance corrections and monthly summaries, and Student attendance visibility to verify privacy and tracking behavior.
+- **Outcome:** Confirmed role-scoped access, student privacy boundaries, duplicate prevention, and accurate monthly class tracking across all three portals.
+
+### 3. Automated Test Coverage Audit
+- **What CodeZero helped investigate:** Inspected all five backend test files to inventory verified assertions, edge cases, and security checks, and to highlight coverage gaps in route-level authorization, frontend testing, and real database concurrency testing.
+- **What I independently checked:** Independently executed `npm run test:server` locally to validate the actual suite status.
+- **Outcome:** Verified **63 tests passed, 0 failures across 16 suites**, and documented the remaining gaps (authenticated route-level RBAC HTTP tests, frontend component/E2E tests, and live database concurrency tests) as clear areas for future improvement.
 

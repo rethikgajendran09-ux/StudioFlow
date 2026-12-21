@@ -34,6 +34,22 @@ A full-stack MERN application built for managing a multi-room music studio with 
 
 ---
 
+## Application Screenshots
+
+### Admin Dashboard
+![StudioFlow Admin Dashboard displaying studio counts for instruments, teachers, rooms, and students along with seeded instruments, studio rooms, and operating rules](docs/screenshots/admin-dashboard.png)
+
+### Batch Scheduling
+![StudioFlow Batch Scheduling dashboard showing the evening schedule grid, room allocations, filters, and batch management controls](docs/screenshots/batch-scheduling.png)
+
+### Teacher Portal
+![StudioFlow Teacher Portal showing assigned classes, teacher schedule, availability details, and attendance workflow](docs/screenshots/teacher-portal.png)
+
+### Student Portal
+![StudioFlow Student Portal displaying the student overview, scheduled classes, availability preferences, and attendance tracking](docs/screenshots/student-portal.png)
+
+---
+
 ## Technology Stack
 
 | Layer | Technologies |
@@ -195,15 +211,10 @@ npm run build:client
 
 ---
 
-## Screenshots & Demo
+## Demo
 
 - **Live Demo:** _[Add deployed URL here]_
 - **Demo Video / Walkthrough:** _[Add Loom/YouTube link here]_
-- **Screenshots:**
-  - _[Admin Dashboard screenshot]_
-  - _[Admin Scheduling — Daily Room Grid & Weekly Calendar screenshot]_
-  - _[Teacher Mark Attendance screenshot]_
-  - _[Student Attendance & Class Tracking screenshot]_
 
 ---
 
